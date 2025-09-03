@@ -67,3 +67,4 @@ resource "aws_instance" "myinstance" {
 	  tags = {
     Name = "my-instance"
   }
+}
